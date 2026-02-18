@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Sai Shrusti Tours</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+  <style>
+    .swiper {
+      width: 100vw;
+      height: 95vh;
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #444;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  </style>
+</head>
+
+<body>
+
+
+  <header class="navbar">
+    <div class="logo">Sai Shrusti Tours</div>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="locations.html">Locations</a>
+      <a href="packages.html">Tour Packages</a>
+      <a href="vehicles.html">Vehicles</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="user-dashboard.html">Dashboard</a>
+    </nav>
+  </header>
+
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <section class="hero" style="background-image:url('images/hero.jpg')">
+          <h1>Discover the World with<br>Sai Shrusti Tours</h1>
+          <p>Your journey starts with us. Experience unforgettable adventures tailored just for you.</p>
+          <div class="hero-buttons">
+            <a href="locations.html" class="btn primary">Explore Destinations</a>
+            <a href="contact.html" class="btn secondary">Enquire Now</a>
+          </div>
+        </section>
+      </div>
+      <div class="swiper-slide">Slide 2</div>
+      <div class="swiper-slide">Slide 3</div>
+      <div class="swiper-slide">Slide 4</div>
+      <div class="swiper-slide">Slide 5</div>
+      <div class="swiper-slide">Slide 6</div>
+      <div class="swiper-slide">Slide 7</div>
+      <div class="swiper-slide">Slide 8</div>
+      <div class="swiper-slide">Slide 9</div>
+    </div>
+    <div class="swiper-pagination"></div>
+  </div>
+  <!-- HERO -->
+
+
+  <!-- ABOUT -->
+  <section class="section center">
+    <h2>About Sai Shrusti Tours</h2>
+    <img src="images/" alt="">
+    <p class="text">
+      At Sai Shrusti Tours, we believe every journey is a story waiting to be told.
+      With years of experience and a passion for travel, we craft personalized
+      experiences that go beyond the ordinary.
+    </p>
+  </section>
+
+  <!-- LOCATIONS -->
+  <section class="section">
+    <h2 class="center">Locations We Visit</h2>
+    <div class="grid">
+
+      <a href="location-details.html" class="location-card" style="background-image:url('images/loc1.jpg')">
+        Himalayan Treks
+      </a>
+
+      <a href="location-details.html" class="location-card" style="background-image:url('images/loc2.jpg')">
+        Goan Beaches
+      </a>
+
+      <a href="location-details.html" class="location-card" style="background-image:url('images/loc3.jpg')">
+        Rajasthani Deserts
+      </a>
+
+      <a href="location-details.html" class="location-card" style="background-image:url('images/loc4.jpg')">
+        Kerala Backwaters
+      </a>
+
+      <a href="location-details.html" class="location-card" style="background-image:url('images/loc5.jpg')">
+        Spiritual Varanasi
+      </a>
+
+      <a href="location-details.html" class="location-card" style="background-image:url('images/loc6.jpg')">
+        Andaman Islands
+      </a>
+
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section light">
+    <h2 class="center">What Our Customers Say</h2>
+    <div class="reviews">
+      <div class="review-card">
+        ⭐⭐⭐⭐⭐<br>
+        “Amazing experience and perfect planning.”<br>
+        <small>Priya Sharma</small>
+      </div>
+      <div class="review-card">
+        ⭐⭐⭐⭐⭐<br>
+        “Best family trip ever. Highly recommended!”<br>
+        <small>Rahul Singh</small>
+      </div>
+      <div class="review-card">
+        ⭐⭐⭐⭐⭐<br>
+        “Comfortable, spiritual and unforgettable.”<br>
+        <small>Anjali Mehta</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section center">
+    <div class="contact-section">
+  <h2>Plan Your Next Adventure</h2>
+  <form id="contactForm" class="contact-form">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <input type="number" placeholder="Mobile No">
+    <textarea placeholder="Your Message"></textarea>
+    <button class="btn primary" type="submit">Send Message</button>
+  </form>
+</div>
+  </section>
+
+  <!-- FOOTER -->
+ <footer class="site-footer">
+  <div class="footer-container">
+
+    <!-- BRAND -->
+    <div class="footer-col brand">
+      <h2>Sai Shrusti Travels</h2>
+      <p>
+        We help you explore the world with comfort, safety, and unforgettable
+        experiences. Your journey begins with us.
+      </p>
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Tour Packages</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- SERVICES -->
+    <div class="footer-col">
+      <h3>Our Services</h3>
+      <ul>
+        <li><a href="#">Domestic Tours</a></li>
+        <li><a href="#">International Tours</a></li>
+        <li><a href="#">Hotel Booking</a></li>
+        <li><a href="#">Car Rentals</a></li>
+        <li><a href="#">Customized Trips</a></li>
+      </ul>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-col">
+      <h3>Contact Us</h3>
+      <ul class="contact-info">
+        <li>📍 Pune, Maharashtra, India</li>
+        <li>📞 +91 98765 43210</li>
+        <li>✉️ info@saisrustitravels.com</li>
+      </ul>
+
+      <div class="social-links">
+        <a href="#">🌐</a>
+        <a href="#">📘</a>
+        <a href="#">📸</a>
+        <a href="#">🐦</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- TAGS -->
+  <div class="footer-tags">
+    <span>#Travel</span>
+    <span>#Adventure</span>
+    <span>#Tourism</span>
+    <span>#ExploreIndia</span>
+    <span>#HolidayTrips</span>
+  </div>
+
+  <!-- COPYRIGHT -->
+  <footer class="site-footer">
+  <div class="footer-container">
+
+    <!-- BRAND -->
+    <div class="footer-col brand">
+      <h2>Sai Shrusti Travels</h2>
+      <p>
+        We help you explore the world with comfort, safety, and unforgettable
+        experiences. Your journey begins with us.
+      </p>
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Tour Packages</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- SERVICES -->
+    <div class="footer-col">
+      <h3>Our Services</h3>
+      <ul>
+        <li><a href="#">Domestic Tours</a></li>
+        <li><a href="#">International Tours</a></li>
+        <li><a href="#">Hotel Booking</a></li>
+        <li><a href="#">Car Rentals</a></li>
+        <li><a href="#">Customized Trips</a></li>
+      </ul>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-col">
+      <h3>Contact Us</h3>
+      <ul class="contact-info">
+        <li>📍 Pune, Maharashtra, India</li>
+        <li>📞 +91 98765 43210</li>
+        <li>✉️ info@saisrustitravels.com</li>
+      </ul>
+
+      <div class="social-links">
+        <a href="#">🌐</a>
+        <a href="#">📘</a>
+        <a href="#">📸</a>
+        <a href="#">🐦</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- TAGS -->
+  <div class="footer-tags">
+    <span>#Travel</span>
+    <span>#Adventure</span>
+    <span>#Tourism</span>
+    <span>#ExploreIndia</span>
+    <span>#HolidayTrips</span>
+  </div>
+
+  <!-- COPYRIGHT -->
+  <div class="footer-bottom">
+    <p>© 2026 Sai Shrusti Travels. All Rights Reserved.</p>
+  </div>
+</footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      loop: true,
+      autoplay: {
+        delay: 3000,
+        disableOnInteraction: false,
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      }
+    });
+  </script>
+
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Locations – Sai Shrusti Tours</title>
+
+  <!-- COMMON CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<!-- ✅ page identifier for JS -->
+<body class="locations-page">
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">Sai Shrusti Tours</div>
+   <nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="locations.html">Locations</a>
+    <a href="packages.html">Tour Packages</a>
+    <a href="vehicles.html">Vehicles</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="user-dashboard.html">Dashboard</a>
+  </nav>
+</header>
+
+<!-- PAGE TITLE + SEARCH -->
+<section class="section center">
+  <h1>Explore Our Destinations</h1>
+
+  <div class="search-filter">
+    <!-- ✅ real search -->
+    <input 
+      type="text" 
+      id="searchInput" 
+      placeholder="Search destinations..."
+    >
+
+    <!-- ✅ real filter -->
+    <select id="regionFilter">
+      <option value="all">All Regions</option>
+      <option value="asia">Asia</option>
+      <option value="europe">Europe</option>
+      <option value="america">America</option>
+    </select>
+  </div>
+</section>
+
+<!-- DESTINATIONS GRID -->
+<section class="section">
+  <div class="grid">
+
+    <a href="location-details.html"
+       class="destination-card"
+       data-name="bali"
+       data-region="asia">
+      <img src="images/bali.jpg" alt="Bali">
+      <h3>Bali, Indonesia</h3>
+      <p>Experience the spiritual essence and stunning beaches.</p>
+    </a>
+
+    <a href="location-details.html"
+       class="destination-card"
+       data-name="paris"
+       data-region="europe">
+      <img src="images/paris.jpg" alt="Paris">
+      <h3>Paris, France</h3>
+      <p>The city of love, art, and iconic landmarks.</p>
+    </a>
+
+    <a href="location-details.html"
+       class="destination-card"
+       data-name="kyoto"
+       data-region="asia">
+      <img src="images/kyoto.jpg" alt="Kyoto">
+      <h3>Kyoto, Japan</h3>
+      <p>Traditional culture, temples, and serene gardens.</p>
+    </a>
+
+    <a href="location-details.html"
+       class="destination-card"
+       data-name="rome"
+       data-region="europe">
+      <img src="images/rome.jpg" alt="Rome">
+      <h3>Rome, Italy</h3>
+      <p>Journey through ancient history and architecture.</p>
+    </a>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  © 2026 Sai Shrusti Tours. All rights reserved.
+</footer>
+
+<!-- COMMON JS -->
+<script src="js/main.js"></script>
+</body>
+</html>

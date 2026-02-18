@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Dashboard – Sai Shrusti Tours</title>
+
+  <!-- COMMON CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body class="dashboard-page">
+
+<!-- TOP NAVBAR -->
+<header class="navbar">
+  <div class="logo">Sai Shrusti Tours</div>
+  <nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="locations.html">Locations</a>
+    <a href="packages.html">Tour Packages</a>
+    <a href="vehicles.html">Vehicles</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="user-dashboard.html">Dashboard</a>
+  </nav>
+</header>
+
+<!-- DASHBOARD LAYOUT -->
+<div class="dashboard-container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h3>Dashboard</h3>
+    <a href="#" class="active">Home</a>
+    <a href="#">Booking History</a>
+    <a href="#">Enquiry Status</a>
+    <a href="#">Notifications</a>
+    <a href="#">Profile</a>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="dashboard-content">
+
+    <h1>Personal Information</h1>
+    <p class="subtext">Manage your personal details and contact information.</p>
+
+    <!-- PERSONAL INFO -->
+    <div class="card-box">
+      <div class="form-grid">
+        <div>
+          <label>Full Name</label>
+          <input type="text" value="John Doe">
+        </div>
+
+        <div>
+          <label>Email Address</label>
+          <input type="email" value="john.doe@example.com">
+        </div>
+
+        <div>
+          <label>Phone Number</label>
+          <input type="text" value="+91 98765 43210">
+        </div>
+
+        <div>
+          <label>Address</label>
+          <input type="text" value="123 Travel St, City, Country">
+        </div>
+      </div>
+    </div>
+
+    <!-- ACCOUNT SECURITY -->
+    <div class="card-box">
+      <h2>Account Security</h2>
+      <button class="btn secondary full-width">🔑 Change Password</button>
+      <button class="btn secondary full-width">🔐 Setup Two-Factor Authentication</button>
+    </div>
+
+    <!-- EMAIL PREFERENCES -->
+    <div class="card-box">
+      <h2>Email Preferences</h2>
+      <label class="checkbox">
+        <input type="checkbox" checked>
+        Receive updates, special offers, and travel inspiration from Sai Shrusti Tours.
+      </label>
+    </div>
+
+    <!-- DANGER ZONE -->
+    <div class="card-box danger">
+      <h2>Danger Zone</h2>
+      <div class="danger-actions">
+        <button class="btn secondary">⬇ Download My Data</button>
+        <button class="btn danger-btn">🗑 Delete Account</button>
+      </div>
+    </div>
+
+    <!-- SAVE -->
+    <div class="save-bar">
+      <button class="btn primary">💾 Save Changes</button>
+    </div>
+
+  </main>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  © 2026 Sai Shrusti Tours. All rights reserved.
+</footer>
+
+<!-- COMMON JS -->
+<script src="js/main.js"></script>
+</body>
+</html>
